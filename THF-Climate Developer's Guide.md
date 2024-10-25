@@ -27,6 +27,21 @@ Use lowercase alphanumeric characters (`a-z`, `0-9`) in branch names, and separa
 4. Open a pull request (PR) from your branch to `main`.
 5. After review, the PR will be merged into `main`.
 
+### Dos and Don'ts
+
+#### 1. Don't skip upstream branches when merging.
+
+> ❗️ **Don't** merge into main directly if you branched off of other upstream (parent) branches that haven't been merged yet. <br /><br />
+> <img src="./assets/git-branching-avoid-jumping-over-branches.png" alt="Avoid skipping branches diagram" height="400"/>
+
+
+> 👍 **Do** merge into parent branch directly, if your changes are dependent on unmerged branches. <br /><br />
+> <img src="./assets/git-branching-do-dependent-changes.png" alt="Avoid skipping branches diagram" height="400"/>
+
+
+> 👍 **Do** branch off of main (or parent of unrelated feature), if your changes unrelated to unmerged branches. <br /><br />
+> <img src="./assets/git-branching-do-unrelated-changes.png" alt="Avoid skipping branches diagram" height="400"/>
+
 ## Commit Messages
 
 Follow the [Conventional Commits](https://www.conventionalcommits.org/) standard:
