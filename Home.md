@@ -8,4 +8,4 @@ THF-Climate visualises climate data about Tempelhofer Feld in Berlin. It aims to
 
 ## Table of contents
 
-1. [Developer's Guide](./THF-Climate%20Developer's%20Guide.md)
+1. [Developer's Guide](https://github.com/codeuniversity/thf-climate/wiki/THF-Climate-Developer's-Guide)
