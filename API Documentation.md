@@ -42,15 +42,16 @@
 ### Temperature Data
 
 - **Temperature**  
-  **Endpoint**: `/temp`  
+  **Endpoint**: `/weather/temperature`  
   **Query Parameters**:
 
   - `startDate` (required): `<UNIX TIMESTAMP SECONDS>`
   - `endDate` (required): `<UNIX TIMESTAMP SECONDS>`
-  - `location` (required): `<LOCATION>`
-  - `temporalResolution` (required): `<TEMPORAL RESOLUTION>`
-  - `aggregation` (required): `<AGGREGATION>`
-    **Response**
+  - `location` (required): `<STRING,"TEMPELHOFER-FELD">`
+  - `temporalResolution` (required): `<STRING, "DAILY" | "MONTHLY">`
+  - `aggregation` (required): `<STRING, "MEAN" | "MEDIAN" | "MAX" | "MIN">`
+  
+  **Response**
 
   ```json
   {
@@ -87,7 +88,11 @@
 
   - `startDate` (required): `<UNIX TIMESTAMP SECONDS>`
   - `endDate` (required): `<UNIX TIMESTAMP SECONDS>`
-  - `location` (required): `<LOCATION>`
+  - `location` (required): `<STRING,"TEMPELHOFER-FELD">`
+  - `temporalResolution` (required): `<STRING, "DAILY" | "MONTHLY">`
+  - `aggregation` (required): `<STRING, "MEAN" | "MEDIAN" | "MAX" | "MIN">`
+  
+  **Response**
 
   ```json
   {
@@ -122,7 +127,11 @@
 
   - `startDate` (required): `<UNIX TIMESTAMP SECONDS>`
   - `endDate` (required): `<UNIX TIMESTAMP SECONDS>`
-  - `location` (required): `<LOCATION>`
+  - `location` (required): `<STRING,"TEMPELHOFER-FELD">`
+  - `temporalResolution` (required): `<STRING, "DAILY" | "MONTHLY">`
+  - `aggregation` (required): `<STRING, "MEAN" | "MEDIAN" | "MAX" | "MIN">`
+  
+  **Response**
 
 ```json
   {
@@ -156,7 +165,11 @@
   **Query Parameters**:
   - `startDate` (required): `<UNIX TIMESTAMP SECONDS>`
   - `endDate` (required): `<UNIX TIMESTAMP SECONDS>`
-  - `location` (required): `<LOCATION>`
+  - `location` (required): `<STRING,"TEMPELHOFER-FELD">`
+  - `temporalResolution` (required): `<STRING, "DAILY" | "MONTHLY">`
+  - `aggregation` (required): `<STRING, "MEAN" | "MEDIAN" | "MAX" | "MIN">`
+  
+  **Response**
 
 ```json
   {
